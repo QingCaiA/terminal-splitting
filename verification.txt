@@ -1,0 +1,269 @@
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+Toolchain leanprover/lean4:v4.19.0
+SHA256 (LF) c30a86e16cdceaa170b46fee651c0226ae2c3bde58130e7a162544a959a18337  Splitting/Ambient.lean
+SHA256 (LF) 150f4ab4232bf88010830f69267ae1df6cd2802ed45cdbb78938bc24bba58ab2  Splitting/Application.lean
+SHA256 (LF) 17f8b6c7ecfad3a4bf257eb8130939ffc0719088d8d4ce146b47ba4b3ab6a8c4  Splitting/Attain.lean
+SHA256 (LF) ec9652ac1f256ca1c0a7f695d8d9a0d13f102fb74b7179d5e719d35bf77665a1  Splitting/Basic.lean
+SHA256 (LF) 2bc0cdf48f48d7b4434c6f8b4e25cc7668546f012f9ea72a8ad68c95f2c0e818  Splitting/Bound.lean
+SHA256 (LF) 53a08cc753de40846427e8353672f36303515aa6aeeb37439cbbcd842ff9e7d9  Splitting/Extrema.lean
+SHA256 (LF) 029bfdc3bd217a46def1db5b5f0055ec993399a501fe8a75a55dae3460253091  Splitting/Gap.lean
+SHA256 (LF) ec6ff3ce28cd899dc6aca8e6e20e5ef0f284dc70a2115cd3c1c1cb73523aa9f0  Splitting/Hypothesis.lean
+SHA256 (LF) 47899427a83db7d014a58a2092177bf7310953323ac98f264423680cf43d4ea2  Splitting/Local.lean
+SHA256 (LF) 006c3ecf70cfe1fd587849eeb7f3a462a76cb5b708b42ec8eef097203e6ed83b  Splitting/Major.lean
+SHA256 (LF) 0dc19363ff6f25e73c5a4d4ea52031a2f1d8ab9830e5562f3c5620362f044f6d  Splitting/Prime.lean
+SHA256 (LF) 5b4a8aba63e814009d6b6441502c7d8cc2529e68ec895dba26d1898d266926d2  Splitting/Product.lean
+SHA256 (LF) bfd4fc8dc9e1ec9bb5b0a66b8b91c18b6b56863f245e178fda84078f26baf454  Splitting/Real.lean
+SHA256 (LF) 8d166d0c4d7749044d039311447581fd70f749305be61b07246da0637067f66a  Splitting/Reduction.lean
+SHA256 (LF) fab6388e8de3bfc760904295c54ea4b15edd78482e8c0c53d139cd0413b51db5  Splitting/Replacement.lean
+SHA256 (LF) b05898c8d3d6f03e12e45c2218a768dd1eaae9e86dc2647b25383016591dad0d  Splitting/Rigidity.lean
+SHA256 (LF) 2b4f941a2e9d01b486c3c3d7562ec762699f582d5a3f59eb5e859e884b69fa66  Splitting/Sharp.lean
+SHA256 (LF) 10ea8725482f80a6de56cb0207950d0c636919e63521d2d04864eaa6c7160b92  Splitting/Syl.lean
+SHA256 (LF) 84ad90c07aa3d062741714b9b8f34908488d8566f36b2f58b61d427b07639ec8  Splitting.lean
+SHA256 (LF) 3870fced8e1c98ac6e9438c1404318c2998beab1d2c361b88e6464bcd8443060  Replay.lean
+SHA256 (LF) f911c9d34e2c7ced383c96ed4034f5f46cb7b9d662e6c0c6c9e032912d52dfce  verify.py
+SHA256 (LF) 46c2edd548bfbbbd344963401362d34198576ffa119c61b225b4d0a0a84e658f  lakefile.toml
+SHA256 (LF) 4c1966dfd6021ffcaeb1c387e6612235959c1e14c09cfe76567c3a4738ea98e5  lake-manifest.json
+SHA256 (LF) 55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea  lean-toolchain
+Proof source scan PASS. 56 public theorems.
+PASS lean Splitting.Basic
+PASS lean Splitting.Major
+PASS lean Splitting.Gap
+PASS lean Splitting.Local
+PASS lean Splitting.Syl
+PASS lean Splitting.Real
+PASS lean Splitting.Attain
+PASS lean Splitting.Ambient
+PASS lean Splitting.Hypothesis
+PASS lean Splitting.Sharp
+PASS lean Splitting.Extrema
+PASS lean Splitting.Bound
+PASS lean Splitting.Product
+PASS lean Splitting.Rigidity
+PASS lean Splitting.Replacement
+PASS lean Splitting.Prime
+PASS lean Splitting.Application
+PASS lean Splitting.Reduction
+PASS lean Splitting
+Splitting.wang_large_prime : Nat.Prime 5998279018951962403
+'Splitting.wang_large_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+Splitting.wang_ambient :
+  Splitting.wangR * 11 = 35979351189199316534587473905773572006 ∧
+    Nat.Prime 11 ∧
+      11 ∉ Splitting.wangFactors ∧
+        Splitting.wangFactors.card = 9 ∧
+          (∀ q ∈ Splitting.wangFactors, Nat.Prime q) ∧
+            ∏ q ∈ Splitting.wangFactors, q = Splitting.wangR ∧
+              Splitting.wangC + ∑ q ∈ Splitting.wangFactors, ∏ j ∈ Splitting.wangFactors.erase q, j = Splitting.wangR ∧
+                Splitting.wangC * 11 = Splitting.wangR + 1 ∧
+                  Splitting.syl 11 4 * (Splitting.syl 11 4 - 1) < 11 * (Splitting.wangR + 11)
+'Splitting.wang_ambient' depends on axioms: [propext, Classical.choice, Quot.sound]
+Splitting.not_ambient_hypothesis : ¬Splitting.AmbientHypothesis
+'Splitting.not_ambient_hypothesis' depends on axioms: [propext, Classical.choice, Quot.sound]
+Splitting.prime_replacement_bound {A : Finset ℕ} {p n : ℕ} (h : Splitting.starts A p) (hp : 2 < p) (hn : 1 ≤ n)
+  (x : Fin (n + 1) → ℕ) (hx : ∀ (i : Fin (n + 1)), p < x i) (hpr : ∀ (i : Fin (n + 1)), Nat.Prime (x i))
+  (he : Splitting.endsAt A x) : p * (∏ q ∈ A, q + 2 * p) ≤ Splitting.syl p n * (Splitting.syl p n - 1)
+'Splitting.prime_replacement_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Splitting.sharp_gt {p n : ℕ} (hp : 2 ≤ p) (hn : 1 ≤ n) (i : Fin (n + 1)) : p < Splitting.sharpChain p n i
+'Splitting.sharp_gt' depends on axioms: [propext, Classical.choice, Quot.sound]
+Splitting.sharp_product (p n : ℕ) : p * ∏ i, Splitting.sharpChain p n i = Splitting.syl p n * (Splitting.syl p n - 1)
+'Splitting.sharp_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+Splitting.sharp_sum {p : ℕ} (hp : 2 ≤ p) (n : ℕ) :
+  ∑ i, 1 / ↑(Splitting.sharpChain p n i) = 1 / ↑p + 1 / (↑(Splitting.syl p n) * (↑(Splitting.syl p n) - 1))
+'Splitting.sharp_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Splitting.sharp_fill {p n : ℕ} (hp : 2 ≤ p) (hn : 1 ≤ n) :
+  ∃ c R,
+    c * p = R + 1 ∧
+      p * (R + p) = Splitting.syl p n * (Splitting.syl p n - 1) ∧
+        ∏ i, Splitting.sharpChain p n i = R + p ∧ Splitting.fill R c (Splitting.sharpChain p n)
+'Splitting.sharp_fill' depends on axioms: [propext, Classical.choice, Quot.sound]
+Splitting.sharp_port {p n : ℕ} (hp : 2 ≤ p) (hn : 1 ≤ n) :
+  ∃ c R, c * p = R + 1 ∧ p * (R + p) = Splitting.syl p n * (Splitting.syl p n - 1)
+'Splitting.sharp_port' depends on axioms: [propext, Classical.choice, Quot.sound]
+Splitting.no_exact_subsum {k p R c : ℕ} (hp : 0 < p) (x : Fin k → ℕ) (hx : ∀ (i : Fin k), p < x i)
+  (hf : Splitting.fill R c x) (s : Finset (Fin k)) : ∑ i ∈ s, 1 / ↑(x i) ≠ 1 / ↑p
+'Splitting.no_exact_subsum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Splitting.filling_excess {p n R c : ℕ} (hp : 2 ≤ p) (ht : c * p = R + 1) (x : Fin (n + 1) → ℕ)
+  (hx : ∀ (i : Fin (n + 1)), p < x i) (hf : Splitting.fill R c x) :
+  1 / ↑p < ∑ i, 1 / ↑(x i) ∧ ∑ i, 1 / ↑(x i) - 1 / ↑p < 1 / (↑p * ↑R)
+'Splitting.filling_excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+Splitting.weight_mono {p m n : ℕ} (hp : 2 ≤ p) (hmn : m ≤ n) :
+  1 / (↑(Splitting.syl p n) * (↑(Splitting.syl p n) - 1)) ≤ 1 / (↑(Splitting.syl p m) * (↑(Splitting.syl p m) - 1))
+'Splitting.weight_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+Splitting.sorted_excess {p n : ℕ} (hp : 2 ≤ p) (d : ℕ → ℕ) (hd : ∀ i ≤ n, 0 < d i) (hm : ∀ i < n, d i ≤ d (i + 1))
+  (hne : ∀ m ≤ n + 1, ∑ i ∈ Finset.range m, 1 / ↑(d i) ≠ 1 / ↑p)
+  (hgt : 1 / ↑p < ∑ i ∈ Finset.range (n + 1), 1 / ↑(d i)) :
+  1 / (↑(Splitting.syl p n) * (↑(Splitting.syl p n) - 1)) ≤ ∑ i ∈ Finset.range (n + 1), 1 / ↑(d i) - 1 / ↑p
+'Splitting.sorted_excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+Splitting.general_excess {p n : ℕ} (hp : 2 ≤ p) (x : Fin (n + 1) → ℕ) (hx : ∀ (i : Fin (n + 1)), p < x i)
+  (hno : ∀ (s : Finset (Fin (n + 1))), ∑ i ∈ s, 1 / ↑(x i) ≠ 1 / ↑p) (hgt : 1 / ↑p < ∑ i, 1 / ↑(x i)) :
+  1 / (↑(Splitting.syl p n) * (↑(Splitting.syl p n) - 1)) ≤ ∑ i, 1 / ↑(x i) - 1 / ↑p
+'Splitting.general_excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+Splitting.optimal_bound {p n R c : ℕ} (hp : 2 ≤ p) (hn : 1 ≤ n) (ht : c * p = R + 1) (x : Fin (n + 1) → ℕ)
+  (hx : ∀ (i : Fin (n + 1)), p < x i) (hf : Splitting.fill R c x) :
+  p * (R + p) ≤ Splitting.syl p n * (Splitting.syl p n - 1)
+'Splitting.optimal_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Splitting.prefix_below {p n R c : ℕ} (hp : 2 ≤ p) (hn : 1 ≤ n) (ht : c * p = R + 1) (x : Fin (n + 1) → ℕ)
+  (hx : ∀ (i : Fin (n + 1)), p < x i) (hf : Splitting.fill R c x)
+  (he : p * (R + p) = Splitting.syl p n * (Splitting.syl p n - 1)) (s : Finset (Fin (n + 1))) (hs : s ≠ Finset.univ) :
+  ∑ i ∈ s, 1 / ↑(x i) < 1 / ↑p
+'Splitting.prefix_below' depends on axioms: [propext, Classical.choice, Quot.sound]
+Splitting.shape_product (p n : ℕ) :
+  p * ∏ i ∈ Finset.range (n + 1), Splitting.upperShape p n i = Splitting.syl p n * (Splitting.syl p n - 1)
+'Splitting.shape_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+Splitting.shape_admissible {p : ℕ} (hp : 2 ≤ p) (n : ℕ) :
+  (∀ i ≤ n, 0 < Splitting.upperShape p n i) ∧
+    (∀ i < n, Splitting.upperShape p n i < Splitting.upperShape p n (i + 1)) ∧
+      (∀ m ≤ n, ∑ i ∈ Finset.range m, 1 / ↑(Splitting.upperShape p n i) < 1 / ↑p) ∧
+        1 / ↑p < ∑ i ∈ Finset.range (n + 1), 1 / ↑(Splitting.upperShape p n i)
+'Splitting.shape_admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+Splitting.joint_extremum {p n : ℕ} (hp : 2 ≤ p) (d : ℕ → ℕ) (hd : ∀ i ≤ n, 0 < d i) (hm : ∀ i < n, d i ≤ d (i + 1))
+  (hpre : ∀ m ≤ n, ∑ i ∈ Finset.range m, 1 / ↑(d i) < 1 / ↑p) (hgt : 1 / ↑p < ∑ i ∈ Finset.range (n + 1), 1 / ↑(d i)) :
+  (∀ i ≤ n, d i = Splitting.upperShape p n i) ∨
+    p * ∏ i ∈ Finset.range (n + 1), d i < Splitting.syl p n * (Splitting.syl p n - 1) ∧
+      1 / (↑(Splitting.syl p n) * (↑(Splitting.syl p n) - 1)) < ∑ i ∈ Finset.range (n + 1), 1 / ↑(d i) - 1 / ↑p
+'Splitting.joint_extremum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Splitting.gap_bound {k p R c : ℕ} (hp : 0 < p) (hk : 2 ≤ k) (ht : c * p = R + 1) (x : Fin k → ℕ)
+  (hx : ∀ (i : Fin k), p < x i) (hf : Splitting.fill R c x) : R < (k * p) ^ (2 ^ k - 1)
+'Splitting.gap_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Splitting.obstruction_of_noIntegers {p R c : ℕ} (hp : Nat.Prime p) (hp3 : 3 < p) (ht : c * p = R + 1)
+  (h : Splitting.NoIntegers R c p) : Splitting.Obstruction R c p
+'Splitting.obstruction_of_noIntegers' depends on axioms: [propext, Classical.choice, Quot.sound]
+Splitting.obstruction_refutes {p R c : ℕ} (h : Splitting.Obstruction R c p) : ¬Splitting.Hypothesis19_2
+'Splitting.obstruction_refutes' depends on axioms: [propext, Classical.choice, Quot.sound]
+Splitting.large_obstruction {p R c : ℕ} (hp : Nat.Prime p) (hp3 : 3 < p) (ht : c * p = R + 1) (hb : (5 * p) ^ 31 ≤ R) :
+  Splitting.Obstruction R c p
+'Splitting.large_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Splitting.arbitrarily_large (p : ℕ) (hp : Nat.Prime p) (hp3 : 3 < p) (B : ℕ) :
+  ∃ R c, B < R ∧ Splitting.Obstruction R c p
+'Splitting.arbitrarily_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+Splitting.not_hypothesis19_2 : ¬Splitting.Hypothesis19_2
+'Splitting.not_hypothesis19_2' depends on axioms: [propext, Classical.choice, Quot.sound]
+Splitting.full_hypothesis_vacuous : Splitting.FullHypothesis
+'Splitting.full_hypothesis_vacuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+Splitting.local_five_prime_pow {p R c : ℕ} (hp : Odd p) (ht : c * p = R + 1) (q : ℕ) (hq : Nat.Prime q) (k : ℕ) :
+  ∃ x, (∀ (i : Fin 5), IsUnit (x i)) ∧ Splitting.fill (↑R) (↑c) x
+'Splitting.local_five_prime_pow' depends on axioms: [propext, Classical.choice, Quot.sound]
+Splitting.local_five {p R c : ℕ} (hp : Nat.Prime p) (hp3 : 3 < p) (ht : c * p = R + 1) (q : ℕ) (hq : Nat.Prime q) :
+  ∃ x, (∀ (i : Fin 5), x i ≠ 0) ∧ Splitting.fill (↑R) (↑c) x
+'Splitting.local_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+Splitting.local_five_all_moduli {p R c : ℕ} (hp : Odd p) (ht : c * p = R + 1) (m : ℕ) (hm : 0 < m) :
+  ∃ x, (∀ (i : Fin 5), IsUnit (x i)) ∧ Splitting.fill (↑R) (↑c) x
+'Splitting.local_five_all_moduli' depends on axioms: [propext, Classical.choice, Quot.sound]
+Splitting.compare_products_strict {n : ℕ} (d e : ℕ → ℕ) (hd : ∀ i ≤ n, 0 < d i) (he : ∀ i ≤ n, 0 < e i)
+  (hm : ∀ i < n, d i ≤ d (i + 1)) (hpre : ∀ m ≤ n, ∑ i ∈ Finset.range m, 1 / ↑(d i) ≤ ∑ i ∈ Finset.range m, 1 / ↑(e i))
+  (hne : ∃ i ≤ n, d i ≠ e i) :
+  1 + ↑(d n) * (∑ i ∈ Finset.range (n + 1), 1 / ↑(d i) - ∑ i ∈ Finset.range (n + 1), 1 / ↑(e i)) <
+    ↑(∏ i ∈ Finset.range (n + 1), e i) / ↑(∏ i ∈ Finset.range (n + 1), d i)
+'Splitting.compare_products_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+Splitting.compare_products {n : ℕ} (d e : ℕ → ℕ) (hd : ∀ i ≤ n, 0 < d i) (he : ∀ i ≤ n, 0 < e i)
+  (hm : ∀ i < n, d i ≤ d (i + 1))
+  (hpre : ∀ m ≤ n, ∑ i ∈ Finset.range m, 1 / ↑(d i) ≤ ∑ i ∈ Finset.range m, 1 / ↑(e i)) :
+  1 + ↑(d n) * (∑ i ∈ Finset.range (n + 1), 1 / ↑(d i) - ∑ i ∈ Finset.range (n + 1), 1 / ↑(e i)) ≤
+    ↑(∏ i ∈ Finset.range (n + 1), e i) / ↑(∏ i ∈ Finset.range (n + 1), d i)
+'Splitting.compare_products' depends on axioms: [propext, Classical.choice, Quot.sound]
+Splitting.bound_of_omit_successor {p n R c : ℕ} (hp : 2 ≤ p) (hn : 1 ≤ n) (ht : c * p = R + 1) (x : Fin (n + 1) → ℕ)
+  (hx : ∀ (i : Fin (n + 1)), p < x i) (hf : Splitting.fill R c x) (homit : ∀ (i : Fin (n + 1)), x i ≠ p + 1) :
+  p * (R + 2 * p) ≤ Splitting.syl p n * (Splitting.syl p n - 1)
+'Splitting.bound_of_omit_successor' depends on axioms: [propext, Classical.choice, Quot.sound]
+Splitting.prime_bound {p n R c : ℕ} (hp : Nat.Prime p) (hp2 : 2 < p) (hn : 1 ≤ n) (ht : c * p = R + 1)
+  (x : Fin (n + 1) → ℕ) (hx : ∀ (i : Fin (n + 1)), p < x i) (hf : Splitting.fill R c x)
+  (hpr : ∀ (i : Fin (n + 1)), Nat.Prime (x i)) : p * (R + 2 * p) ≤ Splitting.syl p n * (Splitting.syl p n - 1)
+'Splitting.prime_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Splitting.crossing_product {p n : ℕ} (hp : 2 ≤ p) (d : ℕ → ℕ) (hd : ∀ i ≤ n, 0 < d i) (hm : ∀ i < n, d i ≤ d (i + 1))
+  (hpre : ∀ m ≤ n, ∑ i ∈ Finset.range m, 1 / ↑(d i) < 1 / ↑p) (hgt : 1 / ↑p < ∑ i ∈ Finset.range (n + 1), 1 / ↑(d i)) :
+  p * ∏ i ∈ Finset.range (n + 1), d i < Splitting.syl p n * Splitting.syl p n
+'Splitting.crossing_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+Splitting.positive_preconnected {R c : ℝ} (hr : 0 < R) : IsPreconnected (Splitting.locus R c 0)
+'Splitting.positive_preconnected' depends on axioms: [propext, Classical.choice, Quot.sound]
+Splitting.component_smooth {R c p : ℝ} (hr : 0 < R) (hp : 0 ≤ p) (a : Splitting.X) :
+  Splitting.SmoothGraph (connectedComponentIn (Splitting.locus R c p) a)
+'Splitting.component_smooth' depends on axioms: [propext, Classical.choice, Quot.sound]
+Splitting.full_component_hits_wall {R c p : ℝ} (hr : 0 < R) (hp : 0 < p) (ht : c * p = R + 1) {x : Splitting.X}
+  (hx : x ∈ Splitting.locus R c 0) : ∃ z ∈ connectedComponentIn (Splitting.locus R c 0) x, z 1 = p
+'Splitting.full_component_hits_wall' depends on axioms: [propext, Classical.choice, Quot.sound]
+Splitting.real_five {R c p : ℝ} (hr : 1 ≤ R) (hp : 0 < p) (ht : c * p = R + 1) : Splitting.AboveComponent R c p
+'Splitting.real_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+Splitting.real_input : Splitting.H1
+'Splitting.real_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+Splitting.no_prime_input : ¬Splitting.H2
+'Splitting.no_prime_input' depends on axioms: [propext, Classical.choice, Quot.sound]
+Splitting.replacement_port {A : Finset ℕ} {p : ℕ} (h : Splitting.starts A p) :
+  ∃ c,
+    c + ∑ q ∈ A, ∏ j ∈ A.erase q, j = ∏ q ∈ A, q ∧
+      c * p = ∏ q ∈ A, q + 1 ∧
+        ∀ {k : ℕ} (x : Fin k → ℕ), (∀ (i : Fin k), 0 < x i) → (Splitting.endsAt A x ↔ Splitting.fill (∏ q ∈ A, q) c x)
+'Splitting.replacement_port' depends on axioms: [propext, Classical.choice, Quot.sound]
+Splitting.replacement_bound {A : Finset ℕ} {p n : ℕ} (h : Splitting.starts A p) (hn : 1 ≤ n) (x : Fin (n + 1) → ℕ)
+  (hx : ∀ (i : Fin (n + 1)), p < x i) (he : Splitting.endsAt A x) :
+  p * (∏ q ∈ A, q + p) ≤ Splitting.syl p n * (Splitting.syl p n - 1)
+'Splitting.replacement_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Splitting.sharp_obstruction {p R c : ℕ} (hp : Nat.Prime p) (hp3 : 3 < p) (ht : c * p = R + 1)
+  (hb : Splitting.syl p 4 * (Splitting.syl p 4 - 1) < p * (R + p)) : Splitting.Obstruction R c p
+'Splitting.sharp_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Splitting.wang_obstruction : Splitting.Obstruction Splitting.wangR Splitting.wangC 11
+'Splitting.wang_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Splitting.wang_replacement :
+  Splitting.starts Splitting.wangFactors 11 ∧ ¬∃ x, (∀ (i : Fin 5), 11 < x i) ∧ Splitting.endsAt Splitting.wangFactors x
+'Splitting.wang_replacement' depends on axioms: [propext, Classical.choice, Quot.sound]
+Splitting.ordered_rigidity {p n R c : ℕ} (hp : 2 ≤ p) (hn : 1 ≤ n) (ht : c * p = R + 1) (x : Fin (n + 1) → ℕ)
+  (hx : ∀ (i : Fin (n + 1)), p < x i) (hm : Monotone x) (hf : Splitting.fill R c x)
+  (he : p * (R + p) = Splitting.syl p n * (Splitting.syl p n - 1)) : x = Splitting.sharpChain p n
+'Splitting.ordered_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+Splitting.fill_reindex {ι κ A : Type} [Fintype ι] [Fintype κ] [DecidableEq ι] [DecidableEq κ] [CommSemiring A] {R c : A}
+  {x : ι → A} (hf : Splitting.fill R c x) (e : κ ≃ ι) : Splitting.fill R c (x ∘ ⇑e)
+'Splitting.fill_reindex' depends on axioms: [propext, Classical.choice, Quot.sound]
+Splitting.sharp_rigidity {p n R c : ℕ} (hp : 2 ≤ p) (hn : 1 ≤ n) (ht : c * p = R + 1) (x : Fin (n + 1) → ℕ)
+  (hx : ∀ (i : Fin (n + 1)), p < x i) (hf : Splitting.fill R c x)
+  (he : p * (R + p) = Splitting.syl p n * (Splitting.syl p n - 1)) : x ∘ ⇑(Tuple.sort x) = Splitting.sharpChain p n
+'Splitting.sharp_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+Splitting.strict_prefix_bound {p n : ℕ} (hp : 0 < p) (d : ℕ → ℕ) (hd : ∀ i < n, 0 < d i)
+  (hm : ∀ (i : ℕ), i + 1 < n → d i ≤ d (i + 1)) (hlt : ∀ m ≤ n, ∑ i ∈ Finset.range m, 1 / ↑(d i) < 1 / ↑p) :
+  ∑ i ∈ Finset.range n, 1 / ↑(d i) ≤ 1 / ↑p - 1 / ↑(Splitting.syl p n)
+'Splitting.strict_prefix_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Splitting.upperShape_sum {p : ℕ} (hp : 2 ≤ p) (n : ℕ) :
+  ∑ i ∈ Finset.range (n + 1), 1 / ↑(Splitting.upperShape p n i) =
+    1 / ↑p + 1 / (↑(Splitting.syl p n) * (↑(Splitting.syl p n) - 1))
+'Splitting.upperShape_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Splitting.sharp_excess_strict {p n : ℕ} (hp : 2 ≤ p) (d : ℕ → ℕ) (hd : ∀ i ≤ n, 0 < d i) (hm : ∀ i < n, d i ≤ d (i + 1))
+  (hpre : ∀ m ≤ n, ∑ i ∈ Finset.range m, 1 / ↑(d i) < 1 / ↑p) (hgt : 1 / ↑p < ∑ i ∈ Finset.range (n + 1), 1 / ↑(d i))
+  (hne : ∃ i ≤ n, d i ≠ Splitting.upperShape p n i) :
+  1 / (↑(Splitting.syl p n) * (↑(Splitting.syl p n) - 1)) < ∑ i ∈ Finset.range (n + 1), 1 / ↑(d i) - 1 / ↑p
+'Splitting.sharp_excess_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+Splitting.sharp_excess {p n : ℕ} (hp : 2 ≤ p) (d : ℕ → ℕ) (hd : ∀ i ≤ n, 0 < d i) (hm : ∀ i < n, d i ≤ d (i + 1))
+  (hpre : ∀ m ≤ n, ∑ i ∈ Finset.range m, 1 / ↑(d i) < 1 / ↑p) (hgt : 1 / ↑p < ∑ i ∈ Finset.range (n + 1), 1 / ↑(d i)) :
+  1 / (↑(Splitting.syl p n) * (↑(Splitting.syl p n) - 1)) ≤ ∑ i ∈ Finset.range (n + 1), 1 / ↑(d i) - 1 / ↑p
+'Splitting.sharp_excess' depends on axioms: [propext, Classical.choice, Quot.sound]
+Splitting.syl_step (p n : ℕ) : Splitting.syl p (n + 1) = Splitting.syl p n * (Splitting.syl p n + 1)
+'Splitting.syl_step' does not depend on any axioms
+Splitting.le_syl (p n : ℕ) : p ≤ Splitting.syl p n
+'Splitting.le_syl' depends on axioms: [propext, Quot.sound]
+Splitting.greedy_sum {p : ℕ} (hp : 0 < p) (n : ℕ) :
+  ∑ i ∈ Finset.range n, 1 / ↑(Splitting.syl p i + 1) = 1 / ↑p - 1 / ↑(Splitting.syl p n)
+'Splitting.greedy_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Splitting.greedy_prod (p n : ℕ) : p * ∏ i ∈ Finset.range n, (Splitting.syl p i + 1) = Splitting.syl p n
+'Splitting.greedy_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Splitting.Basic  1 declarations
+Splitting.Local  12 declarations
+Splitting.Real  34 declarations
+Splitting.Gap  11 declarations
+Splitting.Hypothesis  20 declarations
+Splitting.Syl  7 declarations
+Splitting.Ambient  29 declarations
+Splitting.Attain  19 declarations
+Splitting.Major  7 declarations
+Splitting.Sharp  29 declarations
+Splitting.Bound  36 declarations
+Splitting.Replacement  12 declarations
+Splitting.Extrema  14 declarations
+Splitting.Rigidity  16 declarations
+Splitting.Prime  7 declarations
+Splitting.Application  4 declarations
+Splitting.Reduction  10 declarations
+Splitting.Product  7 declarations
+Splitting  0 declarations
+PASS: 19 project modules, 275 unique declarations, 240 theorem entries
+Transitive axiom union: #[propext, Quot.sound, Classical.choice]
+PASS: fresh kernel replay with no project imports in base
+
+PASS clean source check, theorem statements, axiom audit and fresh replay

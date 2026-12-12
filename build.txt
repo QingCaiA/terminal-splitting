@@ -1,0 +1,43 @@
+lake build
+✔ [1934/1949] Built Splitting.Syl
+✔ [1935/1949] Built Splitting.Gap
+✔ [1936/1949] Built Splitting.Hypothesis
+✔ [1937/1949] Built Splitting.Attain
+✔ [1938/1949] Built Splitting.Sharp
+✔ [1939/1949] Built Splitting.Ambient
+✔ [1940/1949] Built Splitting.Extrema
+✔ [1941/1949] Built Splitting.Product
+✔ [1942/1949] Built Splitting.Bound
+✔ [1943/1949] Built Splitting.Rigidity
+✔ [1944/1949] Built Splitting.Replacement
+✔ [1945/1949] Built Splitting.Prime
+✔ [1946/1949] Built Splitting.Application
+✔ [1947/1949] Built Splitting.Reduction
+✔ [1948/1949] Built Splitting
+Build completed successfully.
+Exit code 0
+
+lake env lean -DwarningAsError=true --run Replay.lean
+Splitting.Basic  1 declarations
+Splitting.Local  12 declarations
+Splitting.Real  34 declarations
+Splitting.Gap  11 declarations
+Splitting.Hypothesis  20 declarations
+Splitting.Syl  7 declarations
+Splitting.Ambient  29 declarations
+Splitting.Attain  19 declarations
+Splitting.Major  7 declarations
+Splitting.Sharp  29 declarations
+Splitting.Bound  36 declarations
+Splitting.Replacement  12 declarations
+Splitting.Extrema  14 declarations
+Splitting.Rigidity  16 declarations
+Splitting.Prime  7 declarations
+Splitting.Application  4 declarations
+Splitting.Reduction  10 declarations
+Splitting.Product  7 declarations
+Splitting  0 declarations
+PASS: 19 project modules, 275 unique declarations, 240 theorem entries
+Transitive axiom union: #[propext, Quot.sound, Classical.choice]
+PASS: fresh kernel replay with no project imports in base
+Exit code 0
